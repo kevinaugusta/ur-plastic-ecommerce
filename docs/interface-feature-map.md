@@ -32,4 +32,4 @@ The E-Business report documents the following customer and administrator interfa
 
 ## Portfolio publication notes
 
-Screenshots and original design assets are not included here until they can be checked for personal details, real account information, payment codes and other private content. Source code is likewise pending successful inspection of the project archive. The prototype was documented as a local development project, not a publicly verified live storefront.
+Original report screenshots, design files and unreviewed uploads are excluded. Selected catalog images and a sanitized source-code copy are included in the repository. Contact information and payment identifiers have been replaced with non-actionable demonstration content. The prototype was documented as a local development project, not a publicly verified live storefront.

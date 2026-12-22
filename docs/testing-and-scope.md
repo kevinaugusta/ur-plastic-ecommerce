@@ -1,6 +1,6 @@
 # Functional Testing and Project Scope
 
-The original E-Business report describes staged testing of the main customer and administrative workflows. The following table is a public summary of that reported scope and the intended behavior. No new tests were executed, and no pass rate is claimed.
+The original E-Business report describes staged testing of the main customer and administrative workflows. The following table is a public summary of that reported scope and the intended behavior. PHP syntax was checked on the sanitized source copy; no new functional, database or browser tests were executed, and no pass rate is claimed.
 
 | Scenario | Expected behavior described by the project |
 | --- | --- |
@@ -15,4 +15,4 @@ The original E-Business report describes staged testing of the main customer and
 
 ## Security and deployment boundaries
 
-The coursework discusses secure account management, access restrictions, HTTPS, password handling, backups, monitoring and future infrastructure protection. These are design considerations rather than verified production controls. The original application was a prototype, with simulated QRIS and virtual-account payments. This repository does not include credentials, SQL dumps, customer records, payment identifiers, or local development settings. It is not a deployable production store.
+The coursework discusses secure account management, access restrictions, HTTPS, password handling, backups, monitoring and future infrastructure protection. These are design considerations rather than verified production controls. The original application was a prototype, with simulated QRIS and virtual-account payments. This repository does not include credentials, SQL dumps, customer records, payment identifiers, or local development settings. The included environment template and seed data are for a local demonstration only. No production deployment or security audit has been performed.
