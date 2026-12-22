@@ -99,5 +99,3 @@ The following documentation is based on the original final report and contains o
 - [System design, conceptual object relationships and user workflow](docs/system-design.md)
 - [Customer and administrator feature map](docs/interface-feature-map.md)
 - [Functional testing scope and security boundaries](docs/testing-and-scope.md)
-
-The original academic submission contains personal identifiers and is not included. The diagrams above and in the linked documents are explanatory summaries, not original UML exports.
